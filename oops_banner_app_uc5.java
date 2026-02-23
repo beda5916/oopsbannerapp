@@ -5,7 +5,7 @@
  * concise way at the time of declaration using String.join() method to create each
  * line of the banner. This further enhances code readability and maintainability.
  *
- * @author Developer
+ * @author BEDABRATA BHATTACHARJEE
  * @version 5.0
  */
 
