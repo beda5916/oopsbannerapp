@@ -4,7 +4,7 @@
  * This use case extends UC6 by implementing a CharacterPatternMap class
  * to encapsulate character-to-pattern mappings.
  *
- * @author Prarabdha Sachan
+ * @author BEDABRATA BHATTACHARJEE
  * @version 7.0
  */
 
